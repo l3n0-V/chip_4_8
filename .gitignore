@@ -1,0 +1,13 @@
+/hw-hello-rails/
+/.bundle/
+/config/master.key
+/config/credentials/*.key
+/log/*
+!/log/.keep
+/tmp/*
+!/tmp/.keep
+/storage/*
+!/storage/.keep
+/public/assets
+.env*
+/vendor/bundle
